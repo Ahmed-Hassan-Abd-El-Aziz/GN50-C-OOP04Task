@@ -47,6 +47,24 @@ internal class Program
         public override void Pay() => Console.WriteLine($"{Amount:N2} paid in cash.");
     }
     #endregion
+    #region Requirement 4
+    // 4. Create the CreditCardPayment Type Create a class named CreditCardPayment that: Inherits
+    // from PaymentMethod and implements IRefundable. Implements Pay() to display that the amount is
+    // paid with a credit card. Implements Refund() to display that the amount is refunded to the
+    // credit card. Payment types summary: Payment Type Inherits / Implements Refundable?
+    // CashPayment PaymentMethod No CreditCardPayment PaymentMethod, IRefundable Yes
+    public class CreditCardPayment : PaymentMethod, IRefundable
+    {
+        public CreditCardPayment(decimal amount) : base(amount) { }
+
+        public override void Pay() => Console.WriteLine($"{Amount:N2} paid with a credit card.");
+
+        public void Refund() => Console.WriteLine($"{Amount:N2} refunded to the credit card.");
+    }
+    #endregion
+
+    static void Main(string[] args)
+    {
 
 
     }
