@@ -27,6 +27,15 @@ internal class Program
         public abstract void Pay();
     }
     #endregion
+    #region Requirement 2
+    // 2. Create the IRefundable Type (Interface) Create an interface named IRefundable that
+    // contains: Refund() — a method with no body that must be implemented by any refundable
+    // payment.
+    public interface IRefundable
+    {
+        void Refund();
+    }
+    #endregion
 
 
     }
