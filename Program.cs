@@ -36,6 +36,17 @@ internal class Program
         void Refund();
     }
     #endregion
+    #region Requirement 3
+    // 3. Create the CashPayment Type Create a class named CashPayment that: Inherits from
+    // PaymentMethod. Implements Pay() to display that the amount is paid in cash. Is NOT refundable
+    // (does not implement IRefundable).
+    public class CashPayment : PaymentMethod
+    {
+        public CashPayment(decimal amount) : base(amount) { }
+
+        public override void Pay() => Console.WriteLine($"{Amount:N2} paid in cash.");
+    }
+    #endregion
 
 
     }
