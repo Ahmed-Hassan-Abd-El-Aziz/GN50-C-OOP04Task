@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>GN50-C#OOP04Task-C-OOP04Task</AssemblyName>
+    <RootNamespace>GN50-C#OOP04Task_C_OOP04Task</RootNamespace>
+  </PropertyGroup>
+</Project>
