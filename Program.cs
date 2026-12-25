@@ -68,6 +68,35 @@ internal class Program
 
     static void Main(string[] args)
     {
+        #region Requirement 5
+        // 5. Process the Payments In the Main method: Create an array of type PaymentMethod
+        // containing different payment objects (e.g. a CreditCardPayment and a CashPayment). Loop
+        // over each payment in the array and, for each one: Call Pay(). Call PrintReceipt(). If the
+        // payment is refundable, call Refund(). Note: Only payments that implement IRefundable
+        // should be refunded. Use a type check to decide this at runtime. After running the
+        // application (with a Credit Card payment of 1500 and a Cash payment of 300), the output
+        // should look like this:
+        {
+            PaymentMethod[] payments =
+            {
+                new CreditCardPayment(1500m),
+                new CashPayment(300m)
+            };
+
+            foreach (PaymentMethod payment in payments)
+            {
+                payment.Pay();
+                payment.PrintReceipt();
+
+                if (payment is IRefundable refundable)
+                    refundable.Refund();
+                else
+                    Console.WriteLine("This payment type cannot be refunded.");
+                Console.WriteLine();
+            }
+        }
+        #endregion
+
 
     }
 }
